@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game">
+    <h1>Tic Tac Toe</h1>
+    <div id="status">Your turn (X)</div>
+
+    <div class="game-box">
+      <div class="board-container">
+        <div class="board" id="board"></div>
+        <div id="win-line" class="win-line"></div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="restart">Restart</button>
+      <label><input type="checkbox" id="ai-first"> AI starts</label>
+      <label><input type="radio" name="mode" id="mode-pvp"> 2-Player</label>
+      <label><input type="radio" name="mode" id="mode-pve" checked> vs AI</label>
+      <button id="reset-scores">Reset Scores</button>
+    </div>
+
+    <div class="scoreboard">
+      <span id="score-x">You/X: 0</span> |
+      <span id="score-o">AI/O: 0</span> |
+      <span id="score-draw">Draws: 0</span>
+    </div>
+
+    <div id="popup" class="popup"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
